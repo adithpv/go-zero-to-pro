@@ -1,6 +1,6 @@
 # Go lesson notes
 
-Each lesson links to its source files. Start each Nushell example at the repository root.
+Start each Nushell example at the repository root. Completed exercises link to their source files.
 
 ## 00 · Setup
 
@@ -10,3 +10,9 @@ Each lesson links to its source files. Start each Nushell example at the reposit
 | [L002 · Go Toolchain](00-setup/002-toolchain.md) | Why does an old executable still print Version 1? |
 | [L003 · Modules and Packages](00-setup/003-packages.md) | Why can one file call a function defined in another? |
 | [L004 · Compiler Errors](00-setup/004-compiler-errors.md) | How do I read a compiler error and find the smallest fix? |
+
+## 01 · Fundamentals
+
+| Lesson | Question |
+| --- | --- |
+| [L005 · Variables and Constants](01-fundamentals/005-variables.md) | What value does a variable hold before its first assignment? |

@@ -46,4 +46,4 @@ Run `go doc fmt.Println` to check the function signature. An editor using `gopls
 
 ---
 
-[L003 · Modules and Packages](003-packages.md) · [All notes](../README.md)
+[L003 · Modules and Packages](003-packages.md) · [All notes](../README.md) · [L005 · Variables and Constants](../01-fundamentals/005-variables.md)
