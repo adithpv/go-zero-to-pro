@@ -1,0 +1,12 @@
+# Go lesson notes
+
+Each lesson links to its source files. Start each Nushell example at the repository root.
+
+## 00 · Setup
+
+| Lesson | Question |
+| --- | --- |
+| [L001 · Hello Go](00-setup/001-hello-go.md) | Where does a Go program start? |
+| [L002 · Go Toolchain](00-setup/002-toolchain.md) | Why does an old executable still print Version 1? |
+| [L003 · Modules and Packages](00-setup/003-packages.md) | Why can one file call a function defined in another? |
+| [L004 · Compiler Errors](00-setup/004-compiler-errors.md) | How do I read a compiler error and find the smallest fix? |
