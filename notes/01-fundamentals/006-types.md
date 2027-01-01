@@ -87,4 +87,4 @@ The variable stores the result of the last calculation. If both prices print as 
 
 ---
 
-[L005 · Variables and Constants](005-variables.md) · [All notes](../README.md)
+[L005 · Variables and Constants](005-variables.md) · [All notes](../README.md) · [L007 · Strings, Bytes and Runes](007-strings.md)

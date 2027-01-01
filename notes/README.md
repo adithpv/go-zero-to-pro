@@ -17,3 +17,4 @@ Start each Nushell example at the repository root. Completed exercises link to t
 | --- | --- |
 | [L005 · Variables and Constants](01-fundamentals/005-variables.md) | What value does a variable hold before its first assignment? |
 | [L006 · Data Types and Conversions](01-fundamentals/006-types.md) | Why does converting before division preserve the fraction? |
+| [L007 · Strings, Bytes and Runes](01-fundamentals/007-strings.md) | Why does the rupee sign take three bytes? |
