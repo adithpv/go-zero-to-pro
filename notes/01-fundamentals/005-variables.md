@@ -58,8 +58,12 @@ A **zero value** is the initial value Go supplies when you omit an initializer. 
 
 The first print reads `false` because `var available bool` gives the variable its zero value. The assignment `available = true` updates that same variable. Its type stays `bool`.
 
+## Declaration or assignment?
+
+After `var available bool`, the name already exists in the current block, even before you set it to `true`. A short declaration with `:=` must introduce at least one new non-blank variable in that block. Writing `available := true` here gives `no new variables on left side of :=`. Use `available = true` to update it.
+
 **Recall** · Why would replacing `projects = 1` with `projects := 1` fail in this function?
 
 ---
 
-[L004 · Compiler Errors](../00-setup/004-compiler-errors.md) · [All notes](../README.md)
+[L004 · Compiler Errors](../00-setup/004-compiler-errors.md) · [All notes](../README.md) · [L006 · Data Types and Conversions](006-types.md)

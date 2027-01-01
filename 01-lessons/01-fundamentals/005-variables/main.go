@@ -12,7 +12,7 @@ func main() {
 	fmt.Println("Learning:", language)
 	fmt.Println("Projects before:", projects)
 	fmt.Println("Available:", available)
-	
+
 	projects = 1
 	fmt.Println("Projects after:", projects)
 

@@ -16,3 +16,4 @@ Start each Nushell example at the repository root. Completed exercises link to t
 | Lesson | Question |
 | --- | --- |
 | [L005 · Variables and Constants](01-fundamentals/005-variables.md) | What value does a variable hold before its first assignment? |
+| [L006 · Data Types and Conversions](01-fundamentals/006-types.md) | Why does converting before division preserve the fraction? |
