@@ -63,4 +63,4 @@ go run .
 
 ---
 
-[L007 · Strings, Bytes and Runes](007-strings.md) · [All notes](../README.md)
+[L007 · Strings, Bytes and Runes](007-strings.md) · [All notes](../README.md) · [L009 · Conditionals](009-conditionals.md)

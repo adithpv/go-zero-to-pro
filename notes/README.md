@@ -19,3 +19,4 @@ Start each Nushell example at the repository root. Completed exercises link to t
 | [L006 · Data Types and Conversions](01-fundamentals/006-types.md) | Why does converting before division preserve the fraction? |
 | [L007 · Strings, Bytes and Runes](01-fundamentals/007-strings.md) | Why does the rupee sign take three bytes? |
 | [L008 · Operators and Comparisons](01-fundamentals/008-operators.md) | Can a coupon bypass the minimum cart total? |
+| [L009 · Conditionals](01-fundamentals/009-conditionals.md) | Why should a grade calculator reject 101 before checking for an A? |
