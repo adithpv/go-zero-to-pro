@@ -65,4 +65,4 @@ The vowel sign in യാ and the final mark in ളം each count as a rune. They
 
 ---
 
-[L006 · Data Types and Conversions](006-types.md) · [All notes](../README.md)
+[L006 · Data Types and Conversions](006-types.md) · [All notes](../README.md) · [L008 · Operators and Comparisons](008-operators.md)
