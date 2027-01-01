@@ -94,4 +94,4 @@ In the starting version, every valid score below 70 reached the final F. The D c
 
 ---
 
-[L008 · Operators and Comparisons](008-operators.md) · [All notes](../README.md)
+[L008 · Operators and Comparisons](008-operators.md) · [All notes](../README.md) · [L010 · Loops](010-loops.md)
